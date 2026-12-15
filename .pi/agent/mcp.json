@@ -1,0 +1,19 @@
+{
+  "$schema": "https://pi.dev/schemas/mcp.schema.json",
+  "mcpServers": {
+    "burpsuite": {
+      "url": "http://127.0.0.1:9876/mcp",
+      "enabled": true,
+      "exposure": "deferred"
+    },
+    "idea": {
+      "url": "http://127.0.0.1:64342/stream",
+      "exposure": "deferred"
+    },
+    "drawio": {
+      "url": "https://mcp.draw.io/mcp",
+      "enabled": true,
+      "exposure": "deferred"
+    }
+  }
+}
