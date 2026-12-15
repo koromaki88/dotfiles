@@ -1,8 +1,6 @@
 ---
-name: Standard Code Review
+name: standard-code-review
 description: Explicitly requested, context-sensitive code review that evaluates correctness, safety, clarity, and tests against the current project's purpose, conventions, and documented scope without imposing unnecessary enterprise architecture.
-metadata:
-  opencode/autoinvoke: false
 disable-model-invocation: true
 ---
 

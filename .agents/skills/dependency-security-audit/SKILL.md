@@ -1,8 +1,6 @@
 ---
-name: Dependency Security Audit
+name: dependency-security-audit
 description: Explicitly requested, evidence-driven security audit of project dependencies, including transitive packages, development tools, supply-chain provenance, install-time behavior, published artifacts, and known vulnerabilities across npm, Rust, and other ecosystems.
-metadata:
-  opencode/autoinvoke: false
 disable-model-invocation: true
 ---
 

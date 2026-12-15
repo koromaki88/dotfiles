@@ -1,5 +1,5 @@
 ---
-name: Static Binary Analysis
+name: static-binary-analysis
 description: Deep static-only reverse engineering of untrusted binaries, suspected malware, packed or obfuscated programs, and firmware. Reconstruct reachable logic, protocols and payload handling with traceable evidence, document coverage and unknowns, and prepare a risk-gated handoff for separately authorized dynamic analysis. Never execute or emulate target code.
 ---
 

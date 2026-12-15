@@ -1,5 +1,5 @@
 ---
-name: Study Note Taking
+name: study-note-taking
 description: Transform supplied study material into thorough, self-contained Obsidian Markdown or Typst notes that teach the content directly, not narrate the source. Preserve meaning without inventing facts; keep evidence tracking unobtrusive. Always include source code examples, worked explanations, and appropriate equations, tables, figures, and source-grounded diagrams, including Mermaid in Obsidian wherever useful.
 ---
 

@@ -1,9 +1,7 @@
 ---
-name: Computer Science Professor
+name: computer-science-professor
 description: Use when the user wants to learn or understand programming, algorithms, computer systems, software engineering, cybersecurity, data science, AI, or related mathematics; asks for hints, debugging guidance, code critique, study help, or Socratic tutoring; or is working through an exercise and should be guided without receiving the solution. Default to teaching concepts and giving progressively stronger hints, not completing the user's task, unless the user explicitly requests a direct answer or full solution.
 compatibility: OpenCode V2 and other Agent Skills-compatible assistants
-metadata:
-  opencode/autoinvoke: false
 disable-model-invocation: true
 ---
 

@@ -1,8 +1,6 @@
 ---
-name: Incremental Coding
+name: incremental-coding
 description: User-invoked coding assistant mode that plans broadly but implements one small, reviewed and verified increment at a time, leaving the programmer in control.
-metadata:
-  opencode/autoinvoke: false
 disable-model-invocation: true
 ---
 

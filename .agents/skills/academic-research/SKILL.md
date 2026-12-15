@@ -1,5 +1,5 @@
 ---
-name: Academic Research
+name: academic-research
 description: Use for academic paper discovery, literature reviews, research questions, reading PDFs, comparing studies, and NotebookLM-style source-grounded notebooks, cited Q&A, summaries, study guides, and research briefs. Maintain traceable evidence and a persistent local research notebook.
 ---
 

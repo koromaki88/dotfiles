@@ -1,8 +1,6 @@
 ---
-name: Enterprise Code Review
+name: enterprise-code-review
 description: Explicitly requested, rigorous production-grade code review requiring traceable accountability for changed code and explicit assessment of correctness, security, scalability, reliability, maintainability, operability, compatibility, and release safety.
-metadata:
-  opencode/autoinvoke: false
 disable-model-invocation: true
 ---
 
