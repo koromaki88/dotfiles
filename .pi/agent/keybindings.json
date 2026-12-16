@@ -2,5 +2,5 @@
     "app.session.new": "alt+n",
     "app.session.resume": "alt+s",
     "app.session.tree": "alt+t",
-    "app.session.fork": "alt+f"
+    "app.session.fork": "alt+shift+f"
 }
